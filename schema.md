@@ -1,4 +1,4 @@
-![Capstone Database](file:///Users/brandonparsons/Downloads/Untitled.png)
+![Capstone Database](Untitled.png)
 
 
 ## Database Schema 
